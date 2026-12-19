@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+actions_log.jsonl
+.coverage
+.ruff_cache/
+htmlcov/
+alcovia-assistant-tools.zip
