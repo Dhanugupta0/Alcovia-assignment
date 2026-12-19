@@ -30,5 +30,10 @@ curl http://127.0.0.1:8000/tools/list_students \
 
 ## Verification
 
-Run `uv run pytest -q` for the [sample contracts](data/sample_calls.json), access matrix, booking boundaries and restart tests. CI checks Ruff, branch coverage and live discovery on Python 3.11 and 3.14.
-# Alcovia-assignment
+Run `uv run pytest -q` for all tests. The following command prints evaluation metrics.
+
+```sh
+uv run pytest -qs tests/test_evaluation.py
+```
+
+The evaluation uses a temporary log and an in-process HTTP client. It checks all caller–target combinations for the three actions and a shared-calendar sequence. FAQ metrics count correct first results and correct empty results on hand-written examples. The examples are local regression cases.
